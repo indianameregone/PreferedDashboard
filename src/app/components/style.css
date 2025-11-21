@@ -1,0 +1,21 @@
+*{
+    background-color: black;
+}
+nav{
+    display: flex;
+    border: 1px solid whitesmoke;
+    justify-content: center;
+    align-items: center;
+}
+ul{
+    display: flex;
+    align-items: center;
+    width: 450px;
+    justify-content: space-around;
+    height: 50px;
+    
+}
+li{
+   list-style: none;
+   height: 30px;
+}
