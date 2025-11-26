@@ -1,10 +1,23 @@
+
 import Image from "next/image";
 import styles from "./page.module.css";
 
-export default function Home() {
+
+const datos = "https://preferedbackend.onrender.com"
+
+
+
+export default async function Home() {
+  const res = await fetch(datos)
+  const data  = await res.json()
+  
   return (
+  
     <div className={styles.page}>
+      <div>{JSON.stringify(data[5][8])}</div>
+      
       <main className={styles.main}>
+        
         <Image
           className={styles.logo}
           src="/next.svg"
